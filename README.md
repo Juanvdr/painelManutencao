@@ -2,6 +2,8 @@
 
 Painel interativo desenvolvido em **Tableau** para acompanhamento de indicadores-chave de **Gestão da Manutenção e Confiabilidade** de frota/ativos industriais, com foco em **Disponibilidade**, **MTBF**, **MTTR**, **Árvore de Paradas (Drill-Down)** e **Matriz de Confiabilidade por Quadrantes**.
 
+![Preview do Painel de Manutenção e Confiabilidade](./assets/preview-painel.jpg)
+
 > **Arquivo pronto para abrir:** [`Painel_Manutencao.twbx`](./Painel_Manutencao.twbx) — pasta de trabalho empacotada já contendo a extração de dados (`.hyper`), sem necessidade de configurar banco de dados local.
 
 ---
@@ -59,6 +61,8 @@ Os dados empacotados na extração `.hyper` correspondem a registros de **Ordens
 
 ```text
 .
+├── assets/
+│   └── preview-painel.jpg   # Captura de tela do painel
 ├── Painel_Manutencao.twbx   # Pasta de trabalho empacotada do Tableau (com extração .hyper)
 └── README.md                # Documentação do projeto
 ```
