@@ -1,0 +1,11 @@
+# Tableau temporary & local files
+*.twbr
+~*.twb
+~*.twbx
+*.log
+Logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
